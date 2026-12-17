@@ -47,7 +47,7 @@
     "homepage": "https://github.com/NickSpaghetti/iac-module-linker#readme",
     "dependencies": {
         "@types/semver": "^7.5.4",
-        "semver": "^7.8.5"
+        "semver": "^7.8.6"
     },
     "devDependencies": {
         "@eslint/js": "^10.0.1",
